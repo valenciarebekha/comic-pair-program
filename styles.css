@@ -1,0 +1,78 @@
+/* TODO: Make this responsive! */
+body {
+    background-color: cornsilk;
+}
+
+h1 {
+    border-top: 2px solid rosybrown;
+    border-bottom: 2px solid rosybrown;
+    padding: 8px 4px;
+    font-family: Baskerville Old Face, serif;
+    font-size: 2.0em;
+    color: #8d5152;
+    line-height: 1.5em;
+}
+
+img {
+    display: block;
+    width: 30%;
+}
+
+p {
+    margin: 30px;
+}
+
+footer {
+    font-weight: bold;
+    text-align: center;
+}
+
+
+/* Mobile layout */
+@media screen and (max-width: 480px) {
+    img {
+        width: 100%;
+    }
+
+    .size2,
+    .size3 {
+        display: none;
+    }
+
+    h1 {
+        border-style: dashed;
+        background: lightskyblue;
+
+    }
+
+    p {
+        margin: 2px;
+    }
+
+}
+
+/*tablet layout*/
+@media screen and (min-width: 480px) and (max-width:960px) {
+    header {
+        display: flex;
+        justify-content: center;
+    }
+
+    section div {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+
+    }
+
+    img.panel {
+        width: 100%;
+    }
+
+    h1 {
+        background-color: lightgreen;
+    }
+
+    p {
+        margin-left: 50px;
+    }
+}
